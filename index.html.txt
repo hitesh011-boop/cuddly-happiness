@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Steve's Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Steve's Blog</h1>
+    <p>Thoughts on F1, Football, Movies, Gaming, and More</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="post1.html">Latest Post</a>
+</nav>
+
+<main>
+    <section class="blog-card">
+        <h2>My First Blog Post</h2>
+        <p>Welcome to my blog! Here I'll share my opinions on sports, movies, games, and whatever interests me.</p>
+        <a href="post1.html">Read More →</a>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Steve's Blog</p>
+</footer>
+
+</body>
+</html>
